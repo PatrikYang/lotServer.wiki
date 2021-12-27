@@ -80,12 +80,12 @@ reboot
 
 ### #安装锐速
 ```
-bash <(wget --no-check-certificate -qO- https://raw.githubusercontent.com/PatrikYang/LotServer-Debian9/master/Install.sh) install 4.9.0-4-amd64
+bash <(wget --no-check-certificate -qO- https://raw.githubusercontent.com/PatrikYang/LotServer/master/Install.sh) install 4.9.0-4-amd64
 ```
 
 ### #更新许可，使用ifconfig查看网卡mac地址，替换00:00:00:00:00:00 
 ```
-wget -qO /appex/etc/apx.lic 'https://api.moeclub.org/lotServer?mac=00:00:00:00:00:00'
+wget -qO /appex/etc/apx.lic 'http://oracle.moumoumao.com/keygen.php?mac=00:00:00:00:00:00'
 ```
 
 ### #编辑sysctl.conf
